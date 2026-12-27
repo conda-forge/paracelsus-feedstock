@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: paracelsus
-  version: "0.16.0"
+  version: "0.16.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/paracelsus-${{ version }}.tar.gz
-  sha256: e40d2e838973060e61d5d7d68fb784ca08a040b22c14dfe25931cfdb00c324ea
+  sha256: 45d9df267b643992689fcbf9f463205e70e99a3042f6bd9695661e16a9252d4c
 
 build:
   number: 0
